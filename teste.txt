@@ -1,0 +1,14 @@
+
+
+Informações de teste:
+- Nome: João Silva
+- Email: joao.silva@exemplo.com
+- Data: 30/07/2026
+- Projeto: Ransomware Educacional
+
+Este arquivo será criptografado pelo encrypter.py e depois
+descriptografado pelo decrypter.py usando a chave "testeransomwares".
+
+Linha 1: Teste de criptografia
+Linha 2: Teste de descriptografia
+Linha 3: Funcionou! :)
